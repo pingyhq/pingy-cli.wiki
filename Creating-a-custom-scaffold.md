@@ -99,7 +99,7 @@ To include files in your scaffolded they must be included in the `files` array. 
 
 | ⚠️ &nbsp; Notes  |
 | --- |
-| When you are creating new files you should use tabs for indentation. This is not a [protest vote in favour of Richard](https://www.youtube.com/watch?v=SsoOG6ZeyUI)! It just makes it easier for us to detab the files and convert them into 2 spaces, 4 spaces or tabs based on user preference during scaffold. |
+| When you are creating new files you should use tabs for indentation. This is not a [protest vote in favour of Richard](https://www.youtube.com/watch?v=SsoOG6ZeyUI)! It just makes it easier for Pingy to detab the files and convert them into 2 spaces, 4 spaces or tabs based on user preference during scaffold. |
 
 
 Optionally you may also include a `vars` object. If this is included then the input file will become a template and you may use the `vars` in the input template using double-curly braces (`{{ foo }}`) for interpolation. Templating uses [Markup.js](https://github.com/adammark/Markup.js/).
