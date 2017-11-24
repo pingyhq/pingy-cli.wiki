@@ -10,7 +10,7 @@ The file may have the following keys:
 * dependencies
 * devDependencies
 * pingyJson
-* files => input output vars
+* files: `[{input, output, vars}]`
 
 ### `dependencies`
 
@@ -26,9 +26,7 @@ Packages that are required by your scaffolded websites in production. The user w
 
 ### `devDependencies`
 
-Packages that are required by your scaffolded websites in development. The user will be prompted to install these files while scaffolding their website. Follows the same format as specified in a [`package.json`](https://docs.npmjs.com/files/package.json#dependencies) file
-
-**Note: You should not include `@pingy/cli` in your `devDependencies`. Pingy CLI will automatically include this while scaffolding your site.**
+Packages that are required by your scaffolded websites in development. The user will be prompted to install these files while scaffolding their website. Follows the same format as specified in a [`package.json`](https://docs.npmjs.com/files/package.json#dependencies) file.
 
 ```json
 "devDependencies": {
@@ -36,7 +34,10 @@ Packages that are required by your scaffolded websites in development. The user 
 },
 ```
 
-⚠️ You need to add the modules to transform your source files as devDependencies. If you are using `.pug` files in your scaffold, you would need to add `pug`.
+| ⚠️ &nbsp; Notes  |
+| --- |
+| You need to add the modules to transform your source files as devDependencies. If you are using `.pug` files in your scaffold, you would need to add `pug`. In the above example, you would need to `node-sass` is added to transform sass files. |
+| You should not include `@pingy/cli` in your `devDependencies`. Pingy CLI will automatically include this while scaffolding your site. |
 
 
 ### `pingyJson`
@@ -96,7 +97,10 @@ To include files in your scaffolded they must be included in the `files` array. 
 ]
 ```
 
-⚠️ You need to add the modules for your file types as devDependencies in the `pingy-scaffold.json`. In the above example, you would need to add `node-sass`.
+| ⚠️ &nbsp; Notes  |
+| --- |
+| When you are creating new files you should use tabs for indentation. This is not a [protest vote in favour of Richard](https://www.youtube.com/watch?v=SsoOG6ZeyUI)! It just makes it easier for us to detab the files and convert them into 2 spaces, 4 spaces or tabs based on user preference during scaffold. |
+
 
 Optionally you may also include a `vars` object. If this is included then the input file will become a template and you may use the `vars` in the input template using double-curly braces (`{{ foo }}`) for interpolation. Templating uses [Markup.js](https://github.com/adammark/Markup.js/).
 
