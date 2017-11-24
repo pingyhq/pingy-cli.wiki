@@ -5,6 +5,8 @@
 In a pingy scaffold only one file is mandatory, `pingy-scaffold.json`.
 The file may have the following keys:
 
+* name (mandatory)
+* description (mandatory)
 * dependencies
 * devDependencies
 * pingyJson
@@ -33,6 +35,9 @@ Packages that are required by your scaffolded websites in development. The user 
     "node-sass": "^4.5.3"
 },
 ```
+
+⚠️ You need to add the modules to transform your source files as devDependencies. If you are using `.pug` files in your scaffold, you would need to add `pug`.
+
 
 ### `pingyJson`
 
@@ -90,6 +95,8 @@ To include files in your scaffolded they must be included in the `files` array. 
   }
 ]
 ```
+
+⚠️ You need to add the modules for your file types as devDependencies in the `pingy-scaffold.json`. In the above example, you would need to add `node-sass`.
 
 Optionally you may also include a `vars` object. If this is included then the input file will become a template and you may use the `vars` in the input template using double-curly braces (`{{ foo }}`) for interpolation. Templating uses [Markup.js](https://github.com/adammark/Markup.js/).
 
