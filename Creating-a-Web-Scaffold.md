@@ -25,6 +25,20 @@ There are really only two things that you need to know about to create your own 
 
 You first create a `pingy-scaffold.json` that contains your base scaffold options. Then, you call `pingy.scaffold(options)` which contains options that extend the base scaffold options. So, essentially the two set of scaffold options are merged.
 
+### Scaffold Options
+
+The scaffold options object has the following keys:
+
+* `name` (mandatory): A short name
+* `description` (mandatory): A longer description
+* `web` (boolean): `true` for Web Scaffolds
+* `dependencies`
+* `devDependencies`
+* `pingyJson`
+* `files`: `[{input, output, vars, includes}]`
+
+You will need to [read more about the scaffold options object here](https://github.com/pingyhq/pingy-cli/wiki/Scaffold-Options).
+
 ### Typical flow
 
 1. User runs `pingy scaffold <your-scaffold-name>`
