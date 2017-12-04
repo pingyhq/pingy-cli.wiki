@@ -15,6 +15,8 @@ The file has the following keys:
 
 **You will need to [read more about the scaffold options object here](https://github.com/pingyhq/pingy-cli/wiki/Scaffold-Options).**
 
+## Scaffold Command
+
 You can test the scaffold using `pingy scaffold <path to your scaffold folder>`. [Read this wiki doc for more information about passing alias/url/paths to the scaffold command](https://github.com/pingyhq/pingy-cli/wiki/The-Scaffold-Command).
 
 ## Example:
