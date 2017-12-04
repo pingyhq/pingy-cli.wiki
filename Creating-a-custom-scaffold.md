@@ -10,7 +10,7 @@ The file may have the following keys:
 * dependencies
 * devDependencies
 * pingyJson
-* files: `[{input, output, vars}]`
+* files: `[{input, output, vars, includes}]`
 
 ### `dependencies`
 
@@ -101,6 +101,7 @@ To include files in your scaffolded they must be included in the `files` array. 
 | --- |
 | When you are creating new files you should use tabs for indentation. This is not a [protest vote in favour of Richard](https://www.youtube.com/watch?v=SsoOG6ZeyUI)! It just makes it easier for Pingy to detab the files and convert them into 2 spaces, 4 spaces or tabs based on user preference during scaffold. |
 
+#### `vars`
 
 Optionally you may also include a `vars` object. If this is included then the input file will become a template and you may use the `vars` in the input template using double-curly braces (`{{ foo }}`) for interpolation. Templating uses [Markup.js](https://github.com/adammark/Markup.js/).
 
@@ -118,9 +119,58 @@ Optionally you may also include a `vars` object. If this is included then the in
 
 Given the above `files` example: If the input file is `alert('Hello {{ foo }}')` then the output will become `alert('Hello World')`.
 
+#### `includes` (v0.11+)
+
+From `v0.11` onwards you may use the `includes` property. This is like the `vars` property except that it will read the entire file (rather than just a string) and allow you to include it within a template. This is then accessible in your template using `{{ includes.x }}` where `x` is the name of your include. Here is an example given the following excerpt from `pingy-scaffold.json`.
+
+```
+"files": [
+  {
+    "input": "templates/scss/template.scss",
+    "output": "styles/main.scss",
+    "includes": {
+      "themeSCSS": "templates/dark/dark.scss"
+    }
+  }
+]
+```
+
+And the following **input** files:
+
+> `templates/dark/dark.scss`
+```scss
+$bg-color: black;
+$primary-color: white;
+body {
+  background: $bg-color;
+}
+```
+
+> `templates/scss/template.scss`
+```
+{{ includes.themeSCSS }}
+h1 { color: $primary-color}
+```
+
+It will yield the following **output**:
+
+> `styles/main.scss` 
+```
+$bg-color: black;
+$primary-color: white;
+body {
+  background: $bg-color;
+}
+h1 { color: $primary-color}
+```
+
 ## The scaffold command
 
 There are three different path/url types that you can use to scaffold a new website. They are:
+
+### `pingy scaffold <alias>`
+
+This is an alias from the scaffold registry, e.g.. `bootstrap`. The scaffold registry is at: https://github.com/pingyhq/scaffolds. 
 
 ### `pingy scaffold <git url>`
 
