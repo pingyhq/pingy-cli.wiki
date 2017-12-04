@@ -153,7 +153,7 @@ h1 { color: $primary-color}
 It will yield the following **output**:
 
 > `styles/main.scss` 
-```
+```scss
 $bg-color: black;
 $primary-color: white;
 body { background: $bg-color; }
