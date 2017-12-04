@@ -8,7 +8,7 @@ Existing scaffolding tools like [Yeoman](http://yeoman.io/) use the <abbr title=
 
 ## How do I *use* a Web Scaffold.
 
-Run `pingy scaffold <name-of-scaffold>` and follow the instructions. It's that easy! Check out [`pingy-scaffold-bootstrap`](https://github.com/pingyhq/pingy-scaffold-bootstrap) for more specifics about how to use the Bootstrap scaffold. You can also [read more about the scaffold command here](https://github.com/pingyhq/pingy-cli/wiki/The-Scaffold-Command)
+Run `pingy scaffold <name-of-scaffold>` and follow the instructions. It's that easy! Check out [`pingy-scaffold-bootstrap`](https://github.com/pingyhq/pingy-scaffold-bootstrap) for more specifics about how to use the Bootstrap scaffold. You can also [read more about the scaffold command here](https://github.com/pingyhq/pingy-cli/wiki/The-Scaffold-Command).
 
 ## How do I *create* a Web Scaffold?
 
