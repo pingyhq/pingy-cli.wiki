@@ -21,6 +21,6 @@ You can test the scaffold using `pingy scaffold <path to your scaffold folder>`.
 
 Take a look at the example repo for `bootstrap-jumbotron`: https://github.com/pingyhq/pingy-scaffold-bootstrap-jumbotron.
 
-You may also scaffold a site from the example repo using `pingy scaffold pingyhq/bootstrap-scaffold`.
+You may also scaffold a site from the example repo using `pingy scaffold pingyhq/bootstrap-jumbotron`.
 
 ![pingy scaffold pingyhq/bootstrap-jumbotron](https://i.imgur.com/omLMEU1.gif)
