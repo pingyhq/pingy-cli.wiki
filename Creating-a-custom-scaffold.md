@@ -168,7 +168,7 @@ h1 { color: $primary-color}
 
 There are three different path/url types that you can use to scaffold a new website. They are:
 
-### `pingy scaffold <alias>`
+### `pingy scaffold <alias>` (v0.11+)
 
 This is an alias from the scaffold registry, e.g.. `bootstrap`. The scaffold registry is at: https://github.com/pingyhq/scaffolds. 
 
