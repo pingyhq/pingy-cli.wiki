@@ -37,7 +37,7 @@ The scaffold options object has the following keys:
 * `pingyJson`
 * `files`: `[{input, output, vars, includes}]`
 
-You will need to [read more about the scaffold options object here](https://github.com/pingyhq/pingy-cli/wiki/Scaffold-Options).
+**You will need to [read more about the scaffold options object here](https://github.com/pingyhq/pingy-cli/wiki/Scaffold-Options).**
 
 ### Typical flow
 
