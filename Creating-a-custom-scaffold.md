@@ -141,9 +141,7 @@ And the following **input** files:
 ```scss
 $bg-color: black;
 $primary-color: white;
-body {
-  background: $bg-color;
-}
+body { background: $bg-color; }
 ```
 
 > `templates/scss/template.scss`
@@ -158,9 +156,7 @@ It will yield the following **output**:
 ```
 $bg-color: black;
 $primary-color: white;
-body {
-  background: $bg-color;
-}
+body { background: $bg-color; }
 h1 { color: $primary-color}
 ```
 
