@@ -1,12 +1,12 @@
 The scaffold options object has the following keys:
 
-* `name` (will use `name` in package.json if omitted): A short name
-* `description` (will use `description` in package.json if omitted): A longer description
-* `web` (boolean): `true` if this is a [Web Scaffold](https://github.com/pingyhq/pingy-cli/wiki/Creating-a-Web-Scaffold)
-* `dependencies`
-* `devDependencies`
-* `pingyJson`
-* `files`: `[{input, output, vars, includes}]`
+* `name` _(string)_: Will use `name` in package.json if omitted
+* `description` _(string)_: Will use `description` in package.json if omitted)
+* `web` _(boolean)_: `true` if this is a [Web Scaffold](https://github.com/pingyhq/pingy-cli/wiki/Creating-a-Web-Scaffold)
+* `dependencies` _(object)_
+* `devDependencies` _(object)_
+* `pingyJson` _(object)_
+* `files` _(array of objects: `[{input, output, vars, includes}]`)_
 
 ### `dependencies`
 
