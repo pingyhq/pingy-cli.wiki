@@ -1,14 +1,16 @@
 There are three different path/url types that you can use to scaffold a new website. They are:
 
 ### `pingy scaffold <alias>`
+> ##### Example: `pingy scaffold bootstrap`
 
 An alias is the name of the `npm` package to scaffold from with the prefix `pingy-scaffold-` removed. For example if you wish to scaffold the package [`pingy-scaffold-bootstrap`](https://www.npmjs.com/package/pingy-scaffold-bootstrap) then use the command `pingy scaffold bootstrap` rather than `pingy scaffold pingy-scaffold-bootstrap`.
 
 ### `pingy scaffold <absolute local path>`
+> ##### Example: `pingy scaffold /Users/dave/code/pingy-scaffolds/bootstrap-jumbotron`
 
-An absolute path on the local filesystem. This will bypass the `install` step in the source scaffold directory, so run that beforehand if needed. Example: `pingy scaffold /Users/dave/code/pingy-scaffolds/bootstrap-jumbotron`.
+An absolute path on the local filesystem. This will bypass the `install` step in the source scaffold directory, so run that beforehand if needed.
 
-### `pingy scaffold <anything else>
+### `pingy scaffold <anything else>`
 
 Anything else will get passed to `npm`. Possible options are:
 
