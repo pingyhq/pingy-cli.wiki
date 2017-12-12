@@ -1,7 +1,7 @@
 The scaffold options object has the following keys:
 
-* `name` (mandatory): A short name
-* `description` (mandatory): A longer description
+* `name` (will use `name` in package.json if omitted): A short name
+* `description` (will use `description` in package.json if omitted): A longer description
 * `web` (boolean): `true` if this is a [Web Scaffold](https://github.com/pingyhq/pingy-cli/wiki/Creating-a-Web-Scaffold)
 * `dependencies`
 * `devDependencies`
