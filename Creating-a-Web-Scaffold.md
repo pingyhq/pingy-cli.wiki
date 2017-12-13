@@ -29,13 +29,13 @@ You first create a `pingy-scaffold.json` that contains your base scaffold option
 
 The scaffold options object has the following keys:
 
-* `name` (mandatory): A short name
-* `description` (mandatory): A longer description
-* `web` (boolean): `true` for Web Scaffolds
-* `dependencies`
-* `devDependencies`
-* `pingyJson`
-* `files`: `[{input, output, vars, includes}]`
+* `name` _(string)_: Will use `name` in package.json if omitted
+* `description` _(string)_: Will use `description` in package.json if omitted)
+* `web` _(boolean)_: `true` if this is a [Web Scaffold](https://github.com/pingyhq/pingy-cli/wiki/Creating-a-Web-Scaffold)
+* `dependencies` _(object)_
+* `devDependencies` _(object)_
+* `pingyJson` _(object)_
+* `files` _(array of objects: `[{input, output, vars, includes}]`)_
 
 **You will need to [read more about the scaffold options object here](https://github.com/pingyhq/pingy-cli/wiki/Scaffold-Options).**
 
