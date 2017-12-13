@@ -1,7 +1,7 @@
 The scaffold options object has the following keys:
 
 * `name` _(string)_: Will use `name` in package.json if omitted
-* `description` _(string)_: Will use `description` in package.json if omitted)
+* `description` _(string)_: Will use `description` in package.json if omitted
 * `web` _(boolean)_: `true` if this is a [Web Scaffold](https://github.com/pingyhq/pingy-cli/wiki/Creating-a-Web-Scaffold)
 * `dependencies` _(object)_
 * `devDependencies` _(object)_
