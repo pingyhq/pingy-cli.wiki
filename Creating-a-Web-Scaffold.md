@@ -1,4 +1,4 @@
-> From `v0.11`, Pingy CLI adds support for Web Scaffolding.
+> From `v0.12`, Pingy CLI adds support for Web Scaffolding.
 
 ## Why?
 
